@@ -1,3 +1,4 @@
+import { SyncBadge } from "@/cloud/AccountUI";
 import * as React from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
@@ -299,13 +300,15 @@ export const TopNav: React.FC<TopNavProps> = ({ onOpenMobileNav, onOpenSearch })
           </AnimatePresence>
         </div>
 
+        <SyncBadge />
+
         <Dropdown
           open={userOpen}
           onOpenChange={setUserOpen}
           align="right"
           items={userItems}
           trigger={
-            <button
+          <button
               type="button"
               className="flex h-9.5 w-9.5 items-center justify-center rounded-xl bg-gradient-primary text-sm font-bold text-white shadow-lg shadow-primary/25 transition-transform hover:scale-105"
               aria-label="Account menu"

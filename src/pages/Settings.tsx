@@ -1,3 +1,4 @@
+import { AccountCard } from "@/cloud/AccountUI";
 import * as React from "react";
 import {
   Moon,
@@ -167,6 +168,7 @@ export const SettingsPage: React.FC = () => {
 
       <div className="grid gap-6 xl:grid-cols-12">
         {/* Profile */}
+        <div className="xl:col-span-12"><AccountCard /></div>
         <Card className="xl:col-span-7">
           <CardHeader className="pb-4">
             <CardTitle className="flex items-center gap-2 text-base">
